@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedgeo — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0E1116;
+    --card: #1A1E24;
+    --text: #F2F1EE;
+    --text-secondary: #9AA0AA;
+    --accent: #FF6B4A;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 32px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 20px;
+    margin-top: 40px;
+    color: var(--accent);
+  }
+  p, li {
+    color: var(--text);
+  }
+  ul {
+    padding-left: 20px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 16px 0;
+  }
+  a {
+    color: var(--accent);
+  }
+  footer {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-top: 60px;
+    border-top: 1px solid var(--card);
+    padding-top: 20px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Wedgeo Privacy Policy</h1>
+  <p class="updated">Last updated: August 18, 2026</p>
+
+  <p>
+    Wedgeo is a block puzzle game with online 1v1, free-for-all, and private
+    room multiplayer. This page explains what data the app collects, why,
+    and how it's handled.
+  </p>
+
+  <h2>No account, no personal information</h2>
+  <div class="card">
+    <p>
+      Wedgeo does not require you to sign up. There is no email, password,
+      username, or registration form. When you open the app for the first
+      time, an anonymous account is created automatically. You are shown a
+      randomly generated player identifier (e.g. "Player #48291") — this
+      is not derived from your name, email, or any personal identity.
+    </p>
+  </div>
+
+  <h2>What data we collect</h2>
+  <ul>
+    <li>
+      <strong>Anonymous player ID and stats:</strong> a randomly generated
+      display identifier, your in-game rating, and match counts (games
+      played, games won). None of this is linked to your real name, email,
+      or any external identity.
+    </li>
+    <li>
+      <strong>Device/installation identifier:</strong> a random ID stored
+      on your device, used only to reconnect you to your existing anonymous
+      account if you restart the app. If you uninstall the app, this is
+      lost and a new anonymous account is created on reinstall.
+    </li>
+    <li>
+      <strong>Match and gameplay data:</strong> board state, moves, and
+      scores during a multiplayer match, used only to run the match fairly
+      (so other players can't see your board, and so no one can fake a
+      score). This data is tied to your anonymous player ID, not to you
+      personally.
+    </li>
+  </ul>
+
+  <h2>What we don't collect</h2>
+  <ul>
+    <li>No name, email address, or phone number</li>
+    <li>No contacts, photos, or location data</li>
+    <li>No advertising identifiers or third-party ad tracking</li>
+    <li>No payment information (the app has no purchases)</li>
+  </ul>
+
+  <h2>How data is stored and protected</h2>
+  <p>
+    Game data is stored using Supabase, a hosted database provider, over
+    encrypted connections (HTTPS/TLS). Access to your own data is
+    restricted using row-level security: other players can see your public
+    score during a match, but never your board state, move history, or any
+    data beyond what's needed to display a fair match.
+  </p>
+
+  <h2>Sharing with third parties</h2>
+  <p>
+    We do not sell, rent, or share your data with third parties. Data is
+    only processed by our infrastructure provider (Supabase) to operate the
+    game itself.
+  </p>
+
+  <h2>Data deletion</h2>
+  <p>
+    Since accounts are anonymous and not tied to any personal information,
+    uninstalling the app effectively ends your association with that
+    anonymous account. If you'd like your account's data manually deleted
+    from our systems, contact us using the details below and include your
+    in-app player ID (e.g. "Player #48291").
+  </p>
+
+  <h2>Children's privacy</h2>
+  <p>
+    Wedgeo does not knowingly collect personal information from anyone,
+    including children. Since no personal information is collected at
+    all, there is no age-gated data to manage.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes, the "Last updated" date above will change and
+    the new version will be posted at this same address.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy or your data can be sent to
+    <a href="mailto:admin@levaralabs.com">admin@levaralabs.com</a>.
+  </p>
+
+  <footer>
+    Wedgeo
+  </footer>
+</main>
+</body>
+</html>
